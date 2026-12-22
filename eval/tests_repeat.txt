@@ -1,0 +1,17 @@
+test_baseline (test_project.Tests.test_baseline) ... ok
+test_budget (test_project.Tests.test_budget) ... ok
+test_chunks (test_project.Tests.test_chunks) ... ok
+test_course (test_project.Tests.test_course) ... ok
+test_loop (test_project.Tests.test_loop) ... ok
+test_metrics (test_project.Tests.test_metrics) ... ok
+test_pdf (test_project.Tests.test_pdf) ... ok
+test_profile (test_project.Tests.test_profile) ... ok
+test_budget (test_ranking.EvidenceTests.test_budget) ... ok
+test_missing (test_ranking.EvidenceTests.test_missing) ... ok
+test_partial (test_ranking.EvidenceTests.test_partial) ... ok
+test_two_sources (test_ranking.EvidenceTests.test_two_sources) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 1.009s
+
+OK

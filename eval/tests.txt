@@ -1,0 +1,13 @@
+test_baseline (test_project.Tests.test_baseline) ... ok
+test_budget (test_project.Tests.test_budget) ... ok
+test_chunks (test_project.Tests.test_chunks) ... ok
+test_course (test_project.Tests.test_course) ... ok
+test_loop (test_project.Tests.test_loop) ... ok
+test_metrics (test_project.Tests.test_metrics) ... ok
+test_pdf (test_project.Tests.test_pdf) ... ok
+test_profile (test_project.Tests.test_profile) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.157s
+
+OK

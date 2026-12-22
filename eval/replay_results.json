@@ -1,0 +1,22 @@
+{
+  "Baseline": {
+    "n": 100,
+    "recall5": 0.78,
+    "recall_pool": 0.78,
+    "citation_accuracy": 0.5319148936170213,
+    "correctness": 0.48,
+    "unsupported": 0,
+    "refusal": 0.76,
+    "false_refusal": 0.08
+  },
+  "Multi-Agent": {
+    "n": 100,
+    "recall5": 0.8266666666666667,
+    "recall_pool": 0.8733333333333333,
+    "citation_accuracy": 0.5806451612903226,
+    "correctness": 0.48,
+    "unsupported": 0,
+    "refusal": 0.88,
+    "false_refusal": 0.08
+  }
+}

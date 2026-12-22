@@ -1,0 +1,110 @@
+{
+  "Baseline": {
+    "all": {
+      "n": 100,
+      "recall5": 0.78,
+      "recall_pool": 0.78,
+      "citation_accuracy": 0.17307692307692307,
+      "correctness": 0.05333333333333334,
+      "unsupported": 0,
+      "refusal": 0.64,
+      "false_refusal": 0.013333333333333334,
+      "ms": 1695.522,
+      "calls": 0.83,
+      "searches": 1
+    },
+    "single": {
+      "n": 50,
+      "recall5": 0.86,
+      "recall_pool": 0.86,
+      "citation_accuracy": 0.06,
+      "correctness": 0.06,
+      "unsupported": 0,
+      "refusal": null,
+      "false_refusal": 0,
+      "ms": 2010.0926,
+      "calls": 1,
+      "searches": 1
+    },
+    "multi": {
+      "n": 25,
+      "recall5": 0.62,
+      "recall_pool": 0.62,
+      "citation_accuracy": 0.3333333333333333,
+      "correctness": 0.04,
+      "unsupported": 0,
+      "refusal": null,
+      "false_refusal": 0.04,
+      "ms": 2057.5504,
+      "calls": 0.96,
+      "searches": 1
+    },
+    "absent": {
+      "n": 25,
+      "recall5": null,
+      "recall_pool": null,
+      "citation_accuracy": 0.0,
+      "correctness": null,
+      "unsupported": 0,
+      "refusal": 0.64,
+      "false_refusal": null,
+      "ms": 704.3524,
+      "calls": 0.36,
+      "searches": 1
+    }
+  },
+  "Multi-Agent": {
+    "all": {
+      "n": 100,
+      "recall5": 0.8266666666666667,
+      "recall_pool": 0.8733333333333333,
+      "citation_accuracy": 0.3625,
+      "correctness": 0.17333333333333334,
+      "unsupported": 0,
+      "refusal": 0.92,
+      "false_refusal": 0.22666666666666666,
+      "ms": 3352.3134,
+      "calls": 1.42,
+      "searches": 2.15
+    },
+    "single": {
+      "n": 50,
+      "recall5": 0.88,
+      "recall_pool": 0.88,
+      "citation_accuracy": 0.10526315789473684,
+      "correctness": 0.08,
+      "unsupported": 0,
+      "refusal": null,
+      "false_refusal": 0.24,
+      "ms": 4366.1238,
+      "calls": 1.7,
+      "searches": 1.7
+    },
+    "multi": {
+      "n": 25,
+      "recall5": 0.72,
+      "recall_pool": 0.86,
+      "citation_accuracy": 0.625,
+      "correctness": 0.36,
+      "unsupported": 0,
+      "refusal": null,
+      "false_refusal": 0.2,
+      "ms": 2630.7448,
+      "calls": 1.24,
+      "searches": 2.28
+    },
+    "absent": {
+      "n": 25,
+      "recall5": null,
+      "recall_pool": null,
+      "citation_accuracy": 0.0,
+      "correctness": null,
+      "unsupported": 0,
+      "refusal": 0.92,
+      "false_refusal": null,
+      "ms": 2046.2612,
+      "calls": 1.04,
+      "searches": 2.92
+    }
+  }
+}
