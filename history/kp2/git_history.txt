@@ -1,0 +1,7 @@
+4857114 | 2026-11-09 | hopkalko-dot | KP2: StudyGraph Multi-Agent prototype + first metrics
+6aabc06 | 2026-11-09 | hopkalko-dot | Update project files
+3b30dc6 | 2026-11-09 | hopkalko-dot | Update project files
+c0c2e68 | 2026-11-09 | hopkalko-dot | Update project files
+c815a0f | 2026-11-09 | hopkalko-dot | Update project files
+b188a51 | 2026-11-09 | hopkalko-dot | Add vectorstore
+bf06eff | 2026-11-09 | hopkalko-dot | Add vectorstore
